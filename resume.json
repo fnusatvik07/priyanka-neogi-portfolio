@@ -1,0 +1,167 @@
+{
+  "name": "Priyanka Neogi",
+  "headline": "AI/LLM Engineer | RAG Systems | Agentic AI",
+  "roles": [
+    "AI LLM Engineer",
+    "RAG Systems Architect",
+    "Agentic AI Developer",
+    "Generative AI Engineer",
+    "LLM Systems Builder"
+  ],
+  "location": "Kolkata, India",
+  "photo": "",
+  "resume_file": "PRIYANKA_NEOGI_AI_DEVOLOPER_CV.pdf",
+  "available": false,
+  "years_experience": "7+",
+  "focus": ["LLM Systems", "Agentic AI", "RAG Architecture"],
+  "contact": {
+    "email": "priyanka.neogi777.ece@gmail.com",
+    "phone": "+91-8334812939",
+    "links": [
+      { "label": "LinkedIn", "url": "" },
+      { "label": "GitHub", "url": "" }
+    ]
+  },
+  "summary": "Production-grade AI engineer turning LLM research into real, shipped systems.",
+  "about": "Priyanka builds and deploys end-to-end AI systems with deep expertise in multi-agent orchestration, advanced RAG pipelines (GraphRAG, Corrective RAG, Adaptive RAG), and LLM optimization. She has delivered measurable results across organizations - from cutting hallucination rates with hybrid retrieval strategies to reducing retrieval mismatch by 25-40% through semantic chunking and improving deployment reliability to 90%+. She works in Python, FastAPI, and containerized microservices, and stays at the frontier of agentic AI with LangGraph, CrewAI, MCP, and A2A protocols.",
+  "metrics": [
+    { "value": "40%+", "label": "Reduction in manual testing effort (TCS)" },
+    { "value": "25-40%", "label": "Retrieval mismatch reduction via semantic chunking" },
+    { "value": "90%+", "label": "Successful deployment rate across release cycles" }
+  ],
+  "experience": [
+    {
+      "role": "AI LLM Analyst",
+      "company": "Innodata Inc.",
+      "dates": "2026 - Present",
+      "bullets": [
+        "Architected and optimized LLM generation pipelines leveraging chain-of-thought, tree-of-thought, and ReAct-style reasoning with open-source and proprietary models to produce verifiable, high-fidelity outputs for complex enterprise tasks.",
+        "Designed and benchmarked production RAG systems with hybrid retrieval (dense embeddings + BM25), cross-encoder reranking, and Corrective RAG patterns - systematically reducing hallucination and improving factual grounding across domain-specific corpora.",
+        "Established LLM evaluation and observability frameworks using LLM-as-Judge scoring, RAGAS/DeepEval-based faithfulness and relevance metrics, and structured adversarial test suites to enforce production-grade reliability.",
+        "Built embedding-driven semantic pipelines for large-scale text classification, entity extraction, and cross-lingual information retrieval across multilingual datasets.",
+        "Led annotation strategy and data quality workflows - designing structured labeling guidelines, inter-annotator agreement benchmarks, and continuous feedback-loop pipelines to improve instruction-following accuracy and output alignment."
+      ],
+      "tags": ["RAG Systems", "LLM Eval", "Hybrid Retrieval"]
+    },
+    {
+      "role": "Generative AI Trainee Engineer",
+      "company": "Genmantra Corp",
+      "dates": "2024 - 2026",
+      "bullets": [
+        "Architected and shipped end-to-end RAG-based AI systems integrating LangChain, LangGraph, and LlamaIndex for stateful, multi-step reasoning workflows including Adaptive RAG and Corrective RAG patterns.",
+        "Built multi-agent AI architectures with configurable agent graphs, dynamic task decomposition, autonomous tool invocation via function calling, memory persistence, and inter-agent coordination using MCP and A2A communication patterns.",
+        "Implemented high-throughput vector search pipelines using FAISS, Chroma, Qdrant, and Pinecone with state-of-the-art embedding models, achieving sub-second semantic retrieval across large-scale document indices.",
+        "Engineered multimodal retrieval systems using CLIP-based vision-language embeddings for cross-modal text-image understanding, enabling unified search across PDFs, images, and structured datasets.",
+        "Applied LLM compression and efficient serving (LoRA, QLoRA, GPTQ/AWQ quantization) and deployed optimized open-source models via Ollama and vLLM, benchmarking quality-latency tradeoffs against full-precision baselines.",
+        "Designed and deployed production-grade FastAPI microservices with async processing, SSE streaming, Pydantic-validated structured output, and health-check endpoints - containerized with Docker and deployed via HuggingFace Spaces, Streamlit Cloud, and Render.",
+        "Established CI/CD pipelines using Docker and GitHub Actions with integrated model evaluation gates, automated regression testing, and observability via LangSmith and Langfuse for traceable, reproducible deployments."
+      ],
+      "tags": ["Multi-Agent AI", "Vector Search", "FastAPI + Docker"]
+    },
+    {
+      "role": "Assistant System Engineer",
+      "company": "Tata Consultancy Services (TCS)",
+      "dates": "2016 - 2017",
+      "bullets": [
+        "Developed and maintained automated test frameworks using Selenium WebDriver and Python, creating reusable, data-driven test scripts for end-to-end regression, functional, and cross-browser validation of enterprise CRM applications - reducing manual testing effort by over 40%.",
+        "Designed and executed large-scale automation suites for pre-release validation, covering integration testing, system testing, and production-readiness checks across monthly go-live cycles.",
+        "Conducted root-cause analysis and defect triage for production incidents, contributing to a 90%+ successful deployment rate.",
+        "Streamlined testing and deployment workflows through automation, continuous process improvement, and reusable test-asset libraries."
+      ],
+      "tags": ["40% effort saved", "Selenium + Python", "90%+ deploy rate"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Agentic RAG System with Multi-Step Reasoning",
+      "tag": "Mar 2026",
+      "description": "Fully autonomous agentic RAG system where purpose-built agents - retriever, reasoner, verifier - collaborate through a LangGraph state machine to decompose complex queries, retrieve evidence across multiple sources, and synthesize grounded, cited responses with ReAct-style self-correction loops.",
+      "link": "",
+      "stack": ["Python", "LangChain", "LangGraph", "OpenAI", "FastAPI", "HuggingFace Spaces"]
+    },
+    {
+      "title": "RAG Chunking Optimization and Retrieval Benchmarking",
+      "tag": "Feb 2026",
+      "description": "Systematic empirical study across chunking strategies - fixed-size, recursive, semantic, and parent-child - measuring impact on retrieval precision (Hit@K, MRR) and answer quality (faithfulness, relevance) using RAGAS and DeepEval. Demonstrated 25-40% reduction in retrieval mismatch with semantic and parent-child chunking.",
+      "link": "",
+      "stack": ["Python", "LangChain", "FAISS", "OpenAI", "RAGAS", "DeepEval"]
+    }
+  ],
+  "services": [
+    {
+      "title": "RAG System Design",
+      "description": "End-to-end RAG architecture design and implementation - from document ingestion and chunking strategy to hybrid retrieval, reranking, and grounded generation with hallucination mitigation."
+    },
+    {
+      "title": "Multi-Agent AI Orchestration",
+      "description": "Building autonomous agent systems with LangGraph, CrewAI, and custom orchestration patterns - including stateful workflows, tool use, memory, and inter-agent coordination via MCP/A2A."
+    },
+    {
+      "title": "LLM Evaluation Frameworks",
+      "description": "Designing rigorous LLM-as-Judge scoring, RAGAS/DeepEval pipelines, and adversarial test suites to enforce production-grade reliability and measurable output quality."
+    }
+  ],
+  "speaking": [],
+  "skills": [
+    {
+      "group": "LLMs and Generative AI",
+      "items": ["Prompt Engineering", "Chain-of-Thought", "ReAct Reasoning", "Structured Output", "LLM-as-Judge", "Ollama", "vLLM", "Groq", "Llama 3", "Mistral", "Gemma"],
+      "icon": "ai"
+    },
+    {
+      "group": "RAG and Agentic AI",
+      "items": ["LangChain", "LangGraph", "LlamaIndex", "CrewAI", "Google ADK", "DSPy", "GraphRAG", "Corrective RAG", "Adaptive RAG", "MCP", "A2A Protocol", "FAISS", "Qdrant", "Pinecone", "pgvector"],
+      "icon": "chart"
+    },
+    {
+      "group": "Engineering and MLOps",
+      "items": ["Python", "FastAPI", "Pydantic", "Docker", "GitHub Actions", "CI/CD", "LangSmith", "Langfuse", "HuggingFace Spaces", "Streamlit", "Pytest", "REST APIs"],
+      "icon": "code"
+    },
+    {
+      "group": "Data and NLP",
+      "items": ["SpaCy", "HuggingFace Transformers", "Semantic Search", "Knowledge Graphs", "Entity Extraction", "LoRA", "QLoRA", "GPTQ", "AWQ", "CLIP", "Multimodal Retrieval"],
+      "icon": "wrench"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech - Electronics and Communication Engineering (CGPA: 8.62/10)",
+      "school": "Academy of Technology (MAKAUT)",
+      "year": "2015"
+    }
+  ],
+  "certifications": [
+    { "name": "Fundamentals of Statistics (18.6501x)", "issuer": "MITx" },
+    { "name": "Machine Learning with Python (6.86x)", "issuer": "MITx" },
+    { "name": "Probability - The Science of Uncertainty and Data (6.431x)", "issuer": "MITx" },
+    { "name": "Data Analysis: Statistical Modeling and Computation (6.419x)", "issuer": "MITx" },
+    { "name": "Post-Graduate Certificate in Data Science, Machine Learning and AI", "issuer": "Online" }
+  ],
+  "publications": [],
+  "awards": [],
+  "languages": [],
+  "testimonials": [],
+  "chatbot": [
+    {
+      "q": "What are Priyanka's core areas of expertise?",
+      "a": "Priyanka specializes in LLM-based AI systems, advanced RAG architectures (GraphRAG, Corrective RAG, Adaptive RAG), multi-agent orchestration with LangGraph and CrewAI, and production deployment using FastAPI and Docker. She is particularly strong in LLM evaluation, hybrid retrieval, and agentic reasoning loops."
+    },
+    {
+      "q": "What is Priyanka's current role?",
+      "a": "Priyanka is currently an AI LLM Analyst at Innodata Inc. (2026-Present), where she architects LLM generation pipelines, production RAG systems with hybrid retrieval, and LLM evaluation frameworks using RAGAS, DeepEval, and LLM-as-Judge scoring."
+    },
+    {
+      "q": "What measurable results has Priyanka delivered?",
+      "a": "She reduced manual testing effort by over 40% at TCS through Selenium automation, demonstrated 25-40% reduction in retrieval mismatch using semantic and parent-child chunking strategies, and maintained a 90%+ successful deployment rate across release cycles."
+    },
+    {
+      "q": "What is Priyanka's tech stack?",
+      "a": "Python, FastAPI, LangChain, LangGraph, LlamaIndex, CrewAI, OpenAI/Llama 3/Mistral, FAISS/Qdrant/Pinecone, Docker, GitHub Actions, LangSmith, Langfuse, RAGAS, DeepEval, Ollama, vLLM, and Hugging Face Transformers."
+    },
+    {
+      "q": "How can I contact Priyanka?",
+      "a": "You can reach Priyanka by email at priyanka.neogi777.ece@gmail.com or by phone at +91-8334812939. You can also connect with her on LinkedIn or GitHub (links in the contact section)."
+    }
+  ]
+}
